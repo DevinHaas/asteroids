@@ -27,7 +27,7 @@ def main():
         player.update(dt)
         pygame.display.flip()
         delta = clock.tick(60)
-        dt += delta / 1000
+        dt = delta / 1000
 
 
 if __name__ == "__main__":
