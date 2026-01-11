@@ -55,7 +55,7 @@ def main():
                 if asteroid.collides(shot):
                     log_event("asteroid_shot")
                     shot.kill()
-                    asteroid.kill()
+                    asteroid.split()
                     break
 
 
